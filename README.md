@@ -21,7 +21,7 @@ The study strictly complies with the latest **IEC 62305 (Parts 1-4)** standards 
 ## Methodology & Engineering Tools
 
 ### 1. Risk Management & Assessment (IEC 62305-2)
-* **Software Used:** `RAPPAL_v4`
+* **Software Used:** `RAPPAL_v4`, Autodesk Fusion
 * **Evaluation:** Executed comprehensive risk evaluation considering physical damage ($L_F$), loss of human life ($L_D$), and internal system failure ($L_O$).
 * **Outcome:** Determined that an **LPS Class IV** is the minimum requirement to maintain the risk ($R_1$) below the tolerable limit ($1 \times 10^{-5}$).
 
